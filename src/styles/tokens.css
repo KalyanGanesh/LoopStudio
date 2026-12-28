@@ -1,0 +1,54 @@
+:root {
+  color-scheme: dark;
+
+  /* Studio obsidian surfaces */
+  --bg: #0a0c10;
+  --bg-elevated: #101319;
+  --surface: #151922;
+  --surface-hover: #1b202b;
+  --surface-inset: #0d1016;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  /* High-contrast typography */
+  --text: #f5f7fb;
+  --text-secondary: #c2c9d6;
+  --text-muted: #939db0;
+
+  /* Channel brand accents */
+  --gold: #f5b942;
+  --gold-soft: rgba(245, 185, 66, 0.14);
+  --terracotta: #e05a47;
+  --cyan: #26d9f0;
+  --cyan-soft: rgba(38, 217, 240, 0.14);
+  --emerald: #2ce59b;
+  --emerald-soft: rgba(44, 229, 155, 0.14);
+  --caption-yellow: #ffd84d;
+
+  /* Status tokens */
+  --pass: #2ce59b;
+  --pass-bg: rgba(44, 229, 155, 0.14);
+  --warn: #f5b942;
+  --warn-bg: rgba(245, 185, 66, 0.14);
+  --fail: #ff6b6b;
+  --fail-bg: rgba(255, 107, 107, 0.15);
+
+  /* Font families */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-caption: 'Lilita One', 'Space Grotesk', sans-serif;
+  --font-telugu: 'Noto Sans Telugu', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout & radii */
+  --max-width: 1200px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-lg: 0 28px 64px -20px rgba(0, 0, 0, 0.72);
+  --shadow-md: 0 14px 36px -14px rgba(0, 0, 0, 0.6);
+}

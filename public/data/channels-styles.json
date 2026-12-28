@@ -1,0 +1,803 @@
+{
+  "network": "LoopStudio",
+  "githubRepo": "KalyanGanesh/LoopStudio",
+  "timezone": "Asia/Kolkata",
+  "minGapMinutes": 30,
+  "totalWeeklySlots": 27,
+  "channels": [
+    {
+      "id": "history-kingdoms",
+      "brand": "Kota Katha",
+      "legacyBrand": "YUGA",
+      "subtitle": "History & True Stories",
+      "accentColor": "#F5B942",
+      "secondaryAccent": "#E05A47",
+      "tag": "Ch 1 · Flagship Sample",
+      "role": "Ancient Indian kingdoms, clever sieges, forgotten engineering & jaw-dropping true history told like a friend.",
+      "brandTelugu": "యుగ",
+      "description": "Cinematic Telugu storytelling exploring Telugu and Indian dynasties — Kakatiya, Satavahana, Vijayanagara, Chola, Maurya, and untold heroes of ancient South Asia — backed by inscriptions and scholarly history.",
+      "niche": "Telugu Ancient History, Kingdoms, Architecture & Forgotten Legends",
+      "defaultStyleId": "royal-gold-cinema",
+      "voiceProfile": {
+        "provider": "edge-tts",
+        "voiceId": "te-IN-MohanNeural",
+        "rate": "-2%",
+        "pitch": "-2Hz",
+        "v2UpgradeNote": "te-IN-MohanNeural at +10% energetic storyteller pace (205–235 WPM)",
+        "fallbackChain": [
+          "edge-tts",
+          "gemini-tts",
+          "google-cloud-tts",
+          "sarvam-ai",
+          "elevenlabs"
+        ]
+      },
+      "cadence": {
+        "timezone": "Asia/Kolkata",
+        "shortDays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "shortTimeIst": "19:00",
+        "longDays": [
+          "Tue",
+          "Sat"
+        ],
+        "longTimeIst": "11:00",
+        "audiencePeakNote": "Evening family/storytelling peak for Shorts; late-morning weekend/mid-week deep dives for Long-form."
+      },
+      "series": [
+        {
+          "id": "telugu-empires",
+          "nameEnglish": "Glory of Telugu Empires",
+          "format": "long",
+          "plannedEpisodes": 12
+        },
+        {
+          "id": "60sec-legends",
+          "nameEnglish": "History in 60 Seconds",
+          "format": "short",
+          "plannedEpisodes": 60
+        },
+        {
+          "id": "forts-and-inscriptions",
+          "nameEnglish": "Forts & Inscriptions",
+          "format": "long",
+          "plannedEpisodes": 10
+        }
+      ],
+      "styles": [
+        {
+          "id": "ancient-scroll-3d",
+          "name": "Ancient Scroll 3D",
+          "tagline": "Tactile palm-leaf manuscripts, sculpted kingdom relief maps, and archival warmth",
+          "description": "Evokes copper-plate grants, ink-washed maps, and archival library lamps — warm sepia parchment balanced against cool lapis slate shadows for educational deep dives.",
+          "sceneMotif": "kingdom-relief",
+          "palette": {
+            "bg": "#1A140F",
+            "bgAlt": "#2B2118",
+            "surface": "#3A2C20",
+            "primary": "#C99E67",
+            "secondary": "#3F5E6B",
+            "accent": "#E8CE9C",
+            "text": "#F4EBDA",
+            "muted": "#AC9B82",
+            "glow": "#DFB87A"
+          },
+          "typography": {
+            "headingFont": "Noto Serif Telugu",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Noto Serif Telugu",
+            "weightHeading": 700,
+            "lineHeight": 1.54
+          },
+          "audioSignature": {
+            "bgmMood": "contemplative-archival-strings",
+            "bgmTrackId": "bgm-history-epic",
+            "sfxPalette": [
+              "parchment-sweep",
+              "temple-bell",
+              "whoosh-deep",
+              "riser-tension",
+              "boom-cinematic"
+            ]
+          },
+          "lightingMood": "museum-archival-relief"
+        },
+        {
+          "id": "epic-twilight-battle",
+          "name": "Epic Twilight Battle",
+          "tagline": "Smoldering ember skies, steel moonlight, and high-stakes historical drama",
+          "description": "Designed for decisive sieges and turning-point campaigns — storm-indigo twilight pierced by blazing saffron-orange ember light and cold steel-blue rim contours.",
+          "sceneMotif": "battlefield-embers",
+          "palette": {
+            "bg": "#0B0D14",
+            "bgAlt": "#19131C",
+            "surface": "#231B26",
+            "primary": "#F0642B",
+            "secondary": "#3E5C8A",
+            "accent": "#FFB347",
+            "text": "#FFF4EA",
+            "muted": "#A398A6",
+            "glow": "#FF6A2B"
+          },
+          "typography": {
+            "headingFont": "Ramabhadra",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Ramabhadra",
+            "weightHeading": 400,
+            "lineHeight": 1.5
+          },
+          "audioSignature": {
+            "bgmMood": "intense-siege-percussion",
+            "bgmTrackId": "bgm-history-epic",
+            "sfxPalette": [
+              "sword-clash",
+              "boom-cinematic",
+              "impact-sub",
+              "whoosh-fast",
+              "riser-tension"
+            ]
+          },
+          "lightingMood": "twilight-ember-clash"
+        },
+        {
+          "id": "royal-gold-cinema",
+          "name": "Royal Gold Cinema",
+          "tagline": "Warm sandstone torchlight, gilded monoliths, and timeless Telugu imperial grandeur",
+          "description": "Inspired by Kakatiya granite toranas at dusk — deep obsidian-bronze shadows pierced by molten antique gold key light and royal crimson rim highlights.",
+          "sceneMotif": "temple-monolith",
+          "palette": {
+            "bg": "#0F0B07",
+            "bgAlt": "#1D140C",
+            "surface": "#261A10",
+            "primary": "#D4A037",
+            "secondary": "#8C2D19",
+            "accent": "#F5D076",
+            "text": "#FBF3E0",
+            "muted": "#B8A27A",
+            "glow": "#FFB830"
+          },
+          "typography": {
+            "headingFont": "Tiro Telugu",
+            "bodyFont": "Noto Serif Telugu",
+            "captionFont": "Noto Serif Telugu",
+            "accentFont": "Tiro Telugu",
+            "weightHeading": 400,
+            "lineHeight": 1.56
+          },
+          "audioSignature": {
+            "bgmMood": "epic-royal-tanpura",
+            "bgmTrackId": "bgm-history-epic",
+            "sfxPalette": [
+              "temple-bell",
+              "boom-cinematic",
+              "whoosh-deep",
+              "riser-tension",
+              "impact-sub"
+            ]
+          },
+          "lightingMood": "dramatic-gold-temple"
+        }
+      ]
+    },
+    {
+      "id": "science-modern",
+      "brand": "AtomAdda",
+      "legacyBrand": "TATVA",
+      "subtitle": "Science & How It Works",
+      "accentColor": "#26D9F0",
+      "secondaryAccent": "#4E8BFF",
+      "tag": "Ch 2 · Next Rollout",
+      "role": "Physics, space, everyday engineering analogies, biology & Manim-powered visual explainers in Tenglish.",
+      "brandTelugu": "తత్వ",
+      "description": "High-clarity Telugu science explainers powered by custom Manim visualizations and 3D astrophysics rigs — turning quantum mechanics, relativity, genetics, and space exploration into captivating stories.",
+      "niche": "Modern Science, Quantum Physics, Astrophysics, Biology & Visual Explainers in Telugu",
+      "defaultStyleId": "quantum-neon-lab",
+      "voiceProfile": {
+        "provider": "edge-tts",
+        "voiceId": "te-IN-ShrutiNeural",
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "v2UpgradeNote": "te-IN-ShrutiNeural conversational Tenglish dual-track",
+        "fallbackChain": [
+          "edge-tts",
+          "gemini-tts",
+          "google-cloud-tts",
+          "sarvam-ai",
+          "elevenlabs"
+        ]
+      },
+      "cadence": {
+        "timezone": "Asia/Kolkata",
+        "shortDays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "shortTimeIst": "17:30",
+        "longDays": [
+          "Wed",
+          "Sun"
+        ],
+        "longTimeIst": "10:30",
+        "audiencePeakNote": "Post-school/college early-evening slot for Shorts; Sunday/Wednesday morning curiosity window for Long-form."
+      },
+      "series": [
+        {
+          "id": "quantum-explained",
+          "nameEnglish": "The Quantum World",
+          "format": "long",
+          "plannedEpisodes": 10
+        },
+        {
+          "id": "cosmos-in-a-minute",
+          "nameEnglish": "Cosmos in a Minute",
+          "format": "short",
+          "plannedEpisodes": 60
+        },
+        {
+          "id": "cosmic-blueprint",
+          "nameEnglish": "Cosmic Blueprint",
+          "format": "long",
+          "plannedEpisodes": 12
+        }
+      ],
+      "styles": [
+        {
+          "id": "bio-crystal-clean",
+          "name": "Bio Crystal Clean",
+          "tagline": "Bioluminescent emerald helices, medical glass clarity, and organic precision",
+          "description": "Crafted for genetics, neuroscience, climate, and molecular biology explainers — cool teal-slate lab depths lit by crisp mint-emerald key light and icy aqua rim glow.",
+          "sceneMotif": "bio-helix",
+          "palette": {
+            "bg": "#061214",
+            "bgAlt": "#0B2024",
+            "surface": "#123036",
+            "primary": "#2EE6A6",
+            "secondary": "#32B6D9",
+            "accent": "#A8FFE1",
+            "text": "#EEFFFA",
+            "muted": "#82B0B3",
+            "glow": "#2EE6A6"
+          },
+          "typography": {
+            "headingFont": "Noto Sans Telugu",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Noto Sans Telugu",
+            "weightHeading": 700,
+            "lineHeight": 1.52
+          },
+          "audioSignature": {
+            "bgmMood": "serene-bio-pulse",
+            "bgmTrackId": "bgm-science-ambient",
+            "sfxPalette": [
+              "quantum-chime",
+              "pop-crisp",
+              "whoosh-fast",
+              "cosmic-pulse",
+              "data-tick"
+            ]
+          },
+          "lightingMood": "bioluminescent-clean-lab"
+        },
+        {
+          "id": "cosmic-observatory",
+          "name": "Cosmic Observatory",
+          "tagline": "Deep-space starlight, golden Kepler arcs, and awe-inspiring orbital scale",
+          "description": "Inspired by James Webb imagery and brass astronomical orreries — midnight cosmos illuminated by solar amber key light and cool nebula-blue rim lighting.",
+          "sceneMotif": "cosmic-orrery",
+          "palette": {
+            "bg": "#04060E",
+            "bgAlt": "#0B1024",
+            "surface": "#121A33",
+            "primary": "#F7B731",
+            "secondary": "#4B7BEC",
+            "accent": "#70E1FF",
+            "text": "#F5F7FF",
+            "muted": "#8E9AB8",
+            "glow": "#FFCA57"
+          },
+          "typography": {
+            "headingFont": "Mandali",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Mandali",
+            "weightHeading": 400,
+            "lineHeight": 1.54
+          },
+          "audioSignature": {
+            "bgmMood": "expansive-space-wonder",
+            "bgmTrackId": "bgm-science-ambient",
+            "sfxPalette": [
+              "cosmic-pulse",
+              "quantum-chime",
+              "whoosh-deep",
+              "riser-tension",
+              "boom-cinematic"
+            ]
+          },
+          "lightingMood": "deep-space-solar-orrery"
+        },
+        {
+          "id": "quantum-neon-lab",
+          "name": "Quantum Neon Lab",
+          "tagline": "Crystalline probability shells, electric cyan beams, and razor-sharp precision",
+          "description": "Ultra-clean dark physics lab crafted for quantum mechanics, wave functions, and particle animations — deep void blue lit by luminous cyan key and magenta entanglement rim.",
+          "sceneMotif": "quantum-atoms",
+          "palette": {
+            "bg": "#050A16",
+            "bgAlt": "#0A1429",
+            "surface": "#101E3A",
+            "primary": "#00E5FF",
+            "secondary": "#B44CFF",
+            "accent": "#64FFDA",
+            "text": "#ECF8FF",
+            "muted": "#8AA8C7",
+            "glow": "#00D4FF"
+          },
+          "typography": {
+            "headingFont": "Noto Sans Telugu",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Noto Sans Telugu",
+            "weightHeading": 700,
+            "lineHeight": 1.52
+          },
+          "audioSignature": {
+            "bgmMood": "crystalline-quantum-ambient",
+            "bgmTrackId": "bgm-science-ambient",
+            "sfxPalette": [
+              "quantum-chime",
+              "cosmic-pulse",
+              "whoosh-fast",
+              "spark-burst",
+              "data-tick"
+            ]
+          },
+          "lightingMood": "quantum-laboratory-neon"
+        }
+      ]
+    },
+    {
+      "id": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "legacyBrand": "SUTRA",
+      "subtitle": "AI, Tech, News & Facts",
+      "accentColor": "#2CE59B",
+      "secondaryAccent": "#80F7C4",
+      "tag": "Ch 3 · Next Rollout",
+      "role": "Fast morning AI updates, reasoning models, robotics breakthroughs & punchy developer facts with zero hype.",
+      "brandTelugu": "సూత్ర",
+      "description": "Fast, grounded morning AI & technology briefings in Telugu. Breaking down frontier reasoning models, chips, robotics, open-source breakthroughs, and practical developer implications without hype.",
+      "niche": "AI News, Reasoning Models, Robotics, Developer Tools & Deep Tech in Telugu",
+      "defaultStyleId": "cyber-pulse-dark",
+      "voiceProfile": {
+        "provider": "edge-tts",
+        "voiceId": "te-IN-MohanNeural",
+        "rate": "+6%",
+        "pitch": "+1Hz",
+        "v2UpgradeNote": "te-IN-MohanNeural conversational Tenglish dual-track",
+        "fallbackChain": [
+          "edge-tts",
+          "gemini-tts",
+          "google-cloud-tts",
+          "sarvam-ai",
+          "elevenlabs"
+        ]
+      },
+      "cadence": {
+        "timezone": "Asia/Kolkata",
+        "shortDays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "shortTimeIst": "08:30",
+        "longDays": [
+          "Thu",
+          "Sun"
+        ],
+        "longTimeIst": "18:00",
+        "audiencePeakNote": "Morning commute AI/tech brief for Shorts; Thursday/Sunday early-evening analysis window for Long-form."
+      },
+      "series": [
+        {
+          "id": "morning-ai-brief",
+          "nameEnglish": "Morning AI Brief",
+          "format": "short",
+          "plannedEpisodes": 100
+        },
+        {
+          "id": "ai-deep-dive",
+          "nameEnglish": "AI Deep Dive",
+          "format": "long",
+          "plannedEpisodes": 16
+        },
+        {
+          "id": "tech-decoded",
+          "nameEnglish": "Tech Decoded",
+          "format": "long",
+          "plannedEpisodes": 12
+        }
+      ],
+      "styles": [
+        {
+          "id": "cyber-pulse-dark",
+          "name": "Cyber Pulse Dark",
+          "tagline": "Electric neural lattices, razor-fast data pulses, and frontier AI intensity",
+          "description": "Built for breaking AI model releases and reasoning architectures — carbon-black server darkness cut by acid-lime/cyan telemetry beams and violet rim glow.",
+          "sceneMotif": "neural-grid",
+          "palette": {
+            "bg": "#06060C",
+            "bgAlt": "#0E101F",
+            "surface": "#15182E",
+            "primary": "#00FFAA",
+            "secondary": "#7C4DFF",
+            "accent": "#00D2FF",
+            "text": "#F2F7FF",
+            "muted": "#8A94B2",
+            "glow": "#00FFAA"
+          },
+          "typography": {
+            "headingFont": "Ramabhadra",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Ramabhadra",
+            "weightHeading": 400,
+            "lineHeight": 1.48
+          },
+          "audioSignature": {
+            "bgmMood": "modern-ai-pulse",
+            "bgmTrackId": "bgm-tech-pulse",
+            "sfxPalette": [
+              "glitch-blip",
+              "data-tick",
+              "whoosh-fast",
+              "impact-sub",
+              "spark-burst"
+            ]
+          },
+          "lightingMood": "cyber-neural-server"
+        },
+        {
+          "id": "editorial-glass-news",
+          "name": "Editorial Glass News",
+          "tagline": "Frosted broadcast studio glass, cool cobalt confidence, and crisp morning authority",
+          "description": "Inspired by premium global tech newsrooms — slate-navy architectural glass lit by clean daylight-white key and razor sapphire/coral broadcast accents.",
+          "sceneMotif": "broadcast-glass",
+          "palette": {
+            "bg": "#0C1220",
+            "bgAlt": "#141E33",
+            "surface": "#1C2944",
+            "primary": "#4C9AFF",
+            "secondary": "#FF5C5C",
+            "accent": "#E6F0FF",
+            "text": "#F8FAFF",
+            "muted": "#9AA8C4",
+            "glow": "#4C9AFF"
+          },
+          "typography": {
+            "headingFont": "Noto Sans Telugu",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Noto Sans Telugu",
+            "weightHeading": 700,
+            "lineHeight": 1.5
+          },
+          "audioSignature": {
+            "bgmMood": "crisp-editorial-tech",
+            "bgmTrackId": "bgm-tech-pulse",
+            "sfxPalette": [
+              "data-tick",
+              "pop-crisp",
+              "whoosh-fast",
+              "impact-sub",
+              "glitch-blip"
+            ]
+          },
+          "lightingMood": "broadcast-studio-glass"
+        },
+        {
+          "id": "hyper-facts-pop",
+          "name": "Hyper Facts Pop",
+          "tagline": "Punchy floating 3D cards, vibrant coral-amber energy, and scroll-stopping speed",
+          "description": "High-retention Shorts aesthetic for rapid tech facts and benchmarks — rich plum-indigo backdrop energized by vivid mango-gold key light and electric hot-coral rim.",
+          "sceneMotif": "fact-cards-3d",
+          "palette": {
+            "bg": "#110B1F",
+            "bgAlt": "#1D1233",
+            "surface": "#2A1B47",
+            "primary": "#FF5E7E",
+            "secondary": "#FFD166",
+            "accent": "#38EF7D",
+            "text": "#FFFFFF",
+            "muted": "#C2B3DA",
+            "glow": "#FF5E7E"
+          },
+          "typography": {
+            "headingFont": "Ponnala",
+            "bodyFont": "Noto Sans Telugu",
+            "captionFont": "Noto Sans Telugu",
+            "accentFont": "Ponnala",
+            "weightHeading": 400,
+            "lineHeight": 1.5
+          },
+          "audioSignature": {
+            "bgmMood": "upbeat-tech-facts",
+            "bgmTrackId": "bgm-tech-pulse",
+            "sfxPalette": [
+              "pop-crisp",
+              "spark-burst",
+              "whoosh-fast",
+              "data-tick",
+              "glitch-blip"
+            ]
+          },
+          "lightingMood": "kinetic-pop-cards"
+        }
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "day": "Mon",
+      "dayIndex": 0,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Mon",
+      "dayIndex": 0,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Mon",
+      "dayIndex": 0,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Tue",
+      "dayIndex": 1,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Tue",
+      "dayIndex": 1,
+      "timeIst": "11:00",
+      "format": "long",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Tue",
+      "dayIndex": 1,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Tue",
+      "dayIndex": 1,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Wed",
+      "dayIndex": 2,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Wed",
+      "dayIndex": 2,
+      "timeIst": "10:30",
+      "format": "long",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Wed",
+      "dayIndex": 2,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Wed",
+      "dayIndex": 2,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Thu",
+      "dayIndex": 3,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Thu",
+      "dayIndex": 3,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Thu",
+      "dayIndex": 3,
+      "timeIst": "18:00",
+      "format": "long",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Thu",
+      "dayIndex": 3,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Fri",
+      "dayIndex": 4,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Fri",
+      "dayIndex": 4,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Fri",
+      "dayIndex": 4,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Sat",
+      "dayIndex": 5,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Sat",
+      "dayIndex": 5,
+      "timeIst": "11:00",
+      "format": "long",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Sat",
+      "dayIndex": 5,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Sat",
+      "dayIndex": 5,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    },
+    {
+      "day": "Sun",
+      "dayIndex": 6,
+      "timeIst": "08:30",
+      "format": "short",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Sun",
+      "dayIndex": 6,
+      "timeIst": "10:30",
+      "format": "long",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Sun",
+      "dayIndex": 6,
+      "timeIst": "17:30",
+      "format": "short",
+      "channelId": "science-modern",
+      "brand": "AtomAdda",
+      "accentColor": "#26D9F0"
+    },
+    {
+      "day": "Sun",
+      "dayIndex": 6,
+      "timeIst": "18:00",
+      "format": "long",
+      "channelId": "ai-tech-news",
+      "brand": "Sylicon Bytes",
+      "accentColor": "#2CE59B"
+    },
+    {
+      "day": "Sun",
+      "dayIndex": 6,
+      "timeIst": "19:00",
+      "format": "short",
+      "channelId": "history-kingdoms",
+      "brand": "Kota Katha",
+      "accentColor": "#F5B942"
+    }
+  ]
+}

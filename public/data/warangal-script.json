@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "status": "draft-preview",
+  "episodeId": "warangal-mud-fort-v2",
+  "channel": "Kota Katha",
+  "title": "How Warangal's Mud Fort Outsmarted Steel Siege Engines",
+  "format": "short",
+  "targetDurationSec": 60,
+  "twistTimeSec": 51.5,
+  "voiceProfile": {
+    "voiceId": "te-IN-MohanNeural",
+    "rate": "+10%",
+    "targetWpm": "205–235 WPM"
+  },
+  "captionStyle": {
+    "font": "Lilita One",
+    "highlightColor": "#FFD84D",
+    "strokeColor": "#030303",
+    "maxWordsPerChunk": 2
+  },
+  "note": "Preview blueprint aligned to the 6-beat storytelling structure. Automatically replaced by the final TTS-aligned warangal-mud-fort-v2.json when scripts/publish-sample.sh runs.",
+  "beats": [
+    {
+      "id": "hook",
+      "beatLabel": "1. Hook",
+      "timeRange": "0:00 – 0:03",
+      "isTwist": false,
+      "visualCue": "Wide golden-hour establishing shot of Warangal's thick sloped mud rampart; iron cannonball sinks softly right on frame 0.",
+      "ttsText": "Steel cannons ముందు... ఒక రాణి solid granite వదిలేసి, giant మట్టి గోడ కట్టింది!",
+      "tenglishChunks": [
+        { "text": "Steel cannons", "highlight": true },
+        { "text": "mundu...", "highlight": false },
+        { "text": "oka rani", "highlight": false },
+        { "text": "solid granite", "highlight": true },
+        { "text": "vadilesi,", "highlight": false },
+        { "text": "giant matti", "highlight": true },
+        { "text": "goda", "highlight": true },
+        { "text": "kattindi!", "highlight": false }
+      ]
+    },
+    {
+      "id": "setup",
+      "beatLabel": "2. Setup",
+      "timeRange": "0:03 – 0:12",
+      "isTwist": false,
+      "visualCue": "Aerial sweep over 3 concentric rings of Orugallu fort: outer packed-earth mud ring, moat bridge, inner carved granite Kala Thoranam.",
+      "ttsText": "ఓరుగల్లు కోటకు మూడు భారీ గోడలు ఉన్నాయి. లోపల బలమైన రాయి, కానీ బయట మొత్తం మందపాటి మట్టి! భారీ సైన్యం యుద్ధానికి వచ్చింది.",
+      "tenglishChunks": [
+        { "text": "Orugallu fort", "highlight": true },
+        { "text": "ki 3 rings", "highlight": true },
+        { "text": "unnayi.", "highlight": false },
+        { "text": "Lopala", "highlight": false },
+        { "text": "granite...", "highlight": true },
+        { "text": "bayata", "highlight": false },
+        { "text": "thick matti!", "highlight": true },
+        { "text": "Huge army", "highlight": true },
+        { "text": "approaching.", "highlight": false }
+      ]
+    },
+    {
+      "id": "mocker",
+      "beatLabel": "3. The Mocker",
+      "timeRange": "0:12 – 0:20",
+      "isTwist": false,
+      "visualCue": "Close-up of cocky siege general in emerald armor laughing smugly; Rani Rudrama Devi stays calm with zero explanation.",
+      "ttsText": "ఆ సైన్యపు జనరల్ నవ్వుతూ అన్నాడు — ఇది కోటా, లేక పిల్లల mud castle ఆ? ఒక్క shot కే పగిలిపోతుంది! రాణి మాత్రం సైలెంట్‌గా నవ్వింది.",
+      "tenglishChunks": [
+        { "text": "General", "highlight": true },
+        { "text": "navvuthu...", "highlight": false },
+        { "text": "Idhi kota na,", "highlight": false },
+        { "text": "pillala", "highlight": false },
+        { "text": "mud castle aa?", "highlight": true },
+        { "text": "Okka shot ke", "highlight": true },
+        { "text": "pagilipothundi!", "highlight": true },
+        { "text": "Rani calm ga", "highlight": false },
+        { "text": "smile ichindi.", "highlight": false }
+      ]
+    },
+    {
+      "id": "escalation",
+      "beatLabel": "4. 3× Escalation",
+      "timeRange": "0:20 – 0:39",
+      "isTwist": false,
+      "visualCue": "Rapid 3-round montage: catapult boulder sinks quietly, iron battering ram gets swallowed, cannonball puffs smoke with zero cracks.",
+      "ttsText": "Round one — భారీ boulder విసిరారు, మట్టిలో సైలెంట్‌గా దిగిపోయింది! Round two — giant battering ram గుద్దింది, అక్కడే ఇరుక్కుపోయింది! Round three — hot iron cannonballs వేశారు, పొగ మాత్రమే వచ్చింది, ఒక్క పగులు లేదు!",
+      "tenglishChunks": [
+        { "text": "Round 1:", "highlight": true },
+        { "text": "heavy boulder", "highlight": false },
+        { "text": "sinks quietly!", "highlight": true },
+        { "text": "Round 2:", "highlight": true },
+        { "text": "battering ram", "highlight": false },
+        { "text": "stuck tight!", "highlight": true },
+        { "text": "Round 3:", "highlight": true },
+        { "text": "cannonballs...", "highlight": true },
+        { "text": "thick smoke,", "highlight": false },
+        { "text": "ZERO cracks!", "highlight": true }
+      ]
+    },
+    {
+      "id": "analogy",
+      "beatLabel": "5. Analogy Pivot",
+      "timeRange": "0:39 – 0:51",
+      "isTwist": false,
+      "visualCue": "Side-by-side cutaway plinths: left soft pillow/mud pad absorbs ball smoothly; right rigid stone brick wall shatters into 3D debris chunks.",
+      "ttsText": "అసలు secret ఏంటంటే... ఒక గట్టి brick wall ను గుద్దితే shockwaves వల్ల పగిలిపోతుంది. కానీ మందపాటి pillow ను గుద్దితే? ఆ బలం మొత్తం absorb అవుతుంది! మట్టి గోడ కూడా సరిగ్గా అలాగే పనిచేసింది.",
+      "tenglishChunks": [
+        { "text": "Asalu secret", "highlight": true },
+        { "text": "entante...", "highlight": false },
+        { "text": "brick wall ni", "highlight": true },
+        { "text": "punch chesthe", "highlight": false },
+        { "text": "shockwaves to", "highlight": true },
+        { "text": "shatters!", "highlight": true },
+        { "text": "Kani pillow?", "highlight": true },
+        { "text": "Energy", "highlight": false },
+        { "text": "absorbed!", "highlight": true }
+      ]
+    },
+    {
+      "id": "twist",
+      "beatLabel": "6. Twist Payoff",
+      "timeRange": "0:51 – 1:00",
+      "isTwist": true,
+      "visualCue": "12ms MUSIC DEAD-STOP. General stares at empty cannon cart. Camera whips back to untouched mud wall looping cleanly to frame 0.",
+      "ttsText": "జనరల్ తన ఖాళీ cannon cart వైపు చూస్తుండిపోయాడు. ఆ మట్టి గోడ పడిపోలేదు... అది యుద్ధాన్నే సజీవంగా మింగేసింది! అందుకే...",
+      "tenglishChunks": [
+        { "text": "Empty", "highlight": true },
+        { "text": "cannon cart...", "highlight": true },
+        { "text": "Matti goda", "highlight": false },
+        { "text": "padipoledhu—", "highlight": false },
+        { "text": "attack ne", "highlight": true },
+        { "text": "swallow", "highlight": true },
+        { "text": "chesindi!", "highlight": false },
+        { "text": "Anduke...", "highlight": true }
+      ]
+    }
+  ]
+}
