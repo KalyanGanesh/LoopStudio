@@ -1,7 +1,7 @@
 {
   "network": "LoopStudio",
   "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
-  "updatedAt": "2026-12-29T14:20:00Z",
+  "updatedAt": "2026-12-29T15:42:00Z",
   "timezone": "Asia/Kolkata",
   "activeSchedule": {
     "mode": "1-short-per-day",
@@ -19,6 +19,17 @@
     "upcomingChannel": "Sylicon Bytes (coming soon)"
   },
   "published": [
+    {
+      "id": "atom-adda-ep1-gps-einstein",
+      "channel": "AtomAdda",
+      "handle": "@atom-adda",
+      "title": "GPS Roju 10km Thappu Enduku Avuthundi? | Einstein 38 µs Secret #Shorts",
+      "format": "short",
+      "durationSec": 117.46,
+      "shots": 18,
+      "publishedAt": "2026-12-29T15:41:44Z",
+      "youtubeUrl": "https://youtube.com/shorts/8542e0fNlpI"
+    },
     {
       "id": "warangal-mud-fort-v2",
       "channel": "Kota Katha",
