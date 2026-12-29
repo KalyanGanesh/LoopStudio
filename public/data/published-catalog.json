@@ -1,24 +1,35 @@
 {
   "network": "LoopStudio",
   "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
-  "updatedAt": "2026-12-29T15:42:00Z",
+  "updatedAt": "2026-12-29T16:13:00Z",
   "timezone": "Asia/Kolkata",
   "activeSchedule": {
-    "mode": "1-short-per-day",
-    "slotIST": "19:30",
+    "mode": "2-shorts-per-day (zero-gap)",
+    "slotIST": "12:30 & 19:30",
     "longFormIST": "Sun 11:00",
     "days": {
-      "Mon": "Kota Katha (@kotakatha)",
-      "Tue": "AtomAdda (@atom-adda)",
-      "Wed": "Kota Katha (@kotakatha)",
-      "Thu": "AtomAdda (@atom-adda)",
-      "Fri": "Kota Katha (@kotakatha)",
-      "Sat": "AtomAdda (@atom-adda)",
-      "Sun": "Kota Katha (@kotakatha)"
+      "Mon": "Kota Katha + AtomAdda (12:30 / 19:30)",
+      "Tue": "Kota Katha + AtomAdda (12:30 / 19:30)",
+      "Wed": "Kota Katha + AtomAdda (12:30 / 19:30)",
+      "Thu": "Kota Katha + AtomAdda (12:30 / 19:30)",
+      "Fri": "Kota Katha + AtomAdda (12:30 / 19:30)",
+      "Sat": "Kota Katha + AtomAdda (12:30 / 19:30)",
+      "Sun": "Kota Katha + AtomAdda (12:30 / 19:30)"
     },
-    "upcomingChannel": "Sylicon Bytes (coming soon)"
+    "upcomingChannel": "Sylicon Bytes (16:00 IST drop-in)"
   },
   "published": [
+    {
+      "id": "kota-katha-ep2-golconda-clap",
+      "channel": "Kota Katha",
+      "handle": "@kotakatha",
+      "title": "Golconda Fort Clap Secret | 1 km Paina Sound Ela Vinipistundi?! #Shorts",
+      "format": "short",
+      "durationSec": 100.29,
+      "shots": 18,
+      "publishedAt": "2026-12-29T16:12:51Z",
+      "youtubeUrl": "https://youtube.com/shorts/h1olIWZg_kE"
+    },
     {
       "id": "atom-adda-ep1-gps-einstein",
       "channel": "AtomAdda",
