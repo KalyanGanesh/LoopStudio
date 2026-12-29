@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import type { QaSummaryData, WarangalScriptData } from '../types/studio';
+import { normalizeQa } from '../utils/qa';
 
 interface HeroStageProps {
   qa: QaSummaryData | null;
@@ -76,17 +77,18 @@ export function HeroStage({ qa, script }: HeroStageProps) {
   }, [videoReady, demoRunning, previewChunks.length]);
 
   const activeChunk = previewChunks[chunkIndex % previewChunks.length];
+  const qaMetrics = normalizeQa(qa).metrics;
   const durationLabel =
-    typeof qa?.metrics?.durationSec === 'number'
-      ? `${qa.metrics.durationSec.toFixed(0)}s`
+    typeof qaMetrics.durationSec === 'number'
+      ? `${qaMetrics.durationSec.toFixed(0)}s`
       : `${script?.targetDurationSec ?? 60}s`;
   const wpmLabel =
-    typeof qa?.metrics?.wpm === 'number'
-      ? `${Math.round(qa.metrics.wpm)} WPM`
+    typeof qaMetrics.wpm === 'number'
+      ? `${Math.round(qaMetrics.wpm)} WPM`
       : '205–235 WPM';
   const lufsLabel =
-    typeof qa?.metrics?.lufs === 'number'
-      ? `${qa.metrics.lufs.toFixed(1)} LUFS`
+    typeof qaMetrics.lufs === 'number'
+      ? `${qaMetrics.lufs.toFixed(1)} LUFS`
       : '-14 LUFS';
 
   return (

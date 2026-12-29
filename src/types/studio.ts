@@ -91,24 +91,68 @@ export interface ChannelsData {
   slots: ScheduleSlot[];
 }
 
+export interface QaSuite {
+  suite: string;
+  status: string;
+  metrics?: Record<string, unknown>;
+  checks?: { id?: string; name?: string; status: string; value?: string | number; target?: string; note?: string }[];
+  note?: string;
+}
+
+export interface QaSummaryCounts {
+  total: number;
+  pass: number;
+  warn: number;
+  fail: number;
+}
+
 export interface QaSummaryData {
-  schemaVersion: string;
-  status: 'pending' | 'pass' | 'fail' | 'measured';
-  episodeId: string;
-  channel: string;
-  updatedAt: string | null;
-  passed: boolean | null;
-  summary: string;
-  media: {
+  schemaVersion?: string;
+  status?: 'pending' | 'pass' | 'fail' | 'measured';
+  episodeId?: string;
+  channel?: string;
+  updatedAt?: string | null;
+  checkedAt?: string | null;
+  passed?: boolean | null;
+  summary?: string | QaSummaryCounts;
+  media?: {
     videoUrl: string | null;
     posterUrl: string | null;
     fallbackPosterUrl?: string | null;
     contactSheetUrl: string | null;
   };
-  metrics: Record<string, number | string | boolean | null | undefined>;
+  metrics?: Record<string, number | string | boolean | null | undefined>;
+  suites?: QaSuite[];
   targets?: Record<string, string>;
   checks?: { name: string; status: string; value?: string; target?: string; note?: string }[];
   rawReport?: Record<string, unknown>;
+}
+
+export interface PublishedVideo {
+  id: string;
+  channel: string;
+  handle: string;
+  title: string;
+  format: 'short' | 'long';
+  durationSec: number;
+  shots?: number;
+  publishedAt: string;
+  youtubeUrl: string;
+}
+
+export interface PublishedCatalogData {
+  network: string;
+  siteUrl: string;
+  updatedAt: string;
+  timezone: string;
+  activeSchedule: {
+    mode: string;
+    slotIST: string;
+    longFormIST?: string;
+    days: Record<string, string>;
+    upcomingChannel?: string;
+  };
+  published: PublishedVideo[];
 }
 
 export interface TenglishChunk {

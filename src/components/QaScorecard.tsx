@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,
   CheckCircle2,
@@ -9,6 +9,7 @@ import {
   X,
 } from 'lucide-react';
 import type { QaSummaryData } from '../types/studio';
+import { normalizeQa } from '../utils/qa';
 
 interface QaScorecardProps {
   data: QaSummaryData | null;
@@ -22,16 +23,14 @@ interface MetricSpec {
 }
 
 const METRIC_SPECS: MetricSpec[] = [
-  { key: 'brightnessL50', label: 'Brightness (L50)', target: '>= 52' },
-  { key: 'colourfulness', label: 'Colourfulness', target: 'Vibrant toon range' },
+  { key: 'resolution', label: 'Resolution', target: '1080×1920 (9:16)' },
+  { key: 'durationSec', label: 'Duration', target: 'Story-based', format: (v) => `${Number(v).toFixed(2)}s` },
   { key: 'shotsPerMin', label: 'Shots / min', target: '15–35' },
   { key: 'dissolvePercent', label: 'Dissolve %', target: '0% (hard/motion cuts)', format: (v) => `${v}%` },
   { key: 'movingPercent', label: 'Moving %', target: '>= 92%', format: (v) => `${v}%` },
-  { key: 'wpm', label: 'Speech Pace (WPM)', target: '205–235' },
-  { key: 'pauseMaxSec', label: 'Longest Pause', target: '< 0.50s', format: (v) => `${v}s` },
-  { key: 'lufs', label: 'Loudness (LUFS)', target: '-14 ± 1 LUFS', format: (v) => `${v} LUFS` },
-  { key: 'truePeakDb', label: 'True Peak', target: '<= -1.0 dBTP', format: (v) => `${v} dBTP` },
-  { key: 'lraLu', label: 'Loudness Range', target: '<= 3.5 LU', format: (v) => `${v} LU` },
+  { key: 'lufs', label: 'Loudness (LUFS)', target: '-14 ± 1 LUFS', format: (v) => `${Number(v).toFixed(1)} LUFS` },
+  { key: 'truePeakDb', label: 'True Peak', target: '<= -1.0 dBTP', format: (v) => `${Number(v).toFixed(1)} dBTP` },
+  { key: 'lraLu', label: 'Loudness Range', target: '<= 3.5 LU', format: (v) => `${Number(v).toFixed(1)} LU` },
   { key: 'flickerPopCount', label: 'Flicker / Pop Scan', target: '0 defects' },
   { key: 'groundHue', label: 'Ground Hue', target: 'Warm earth (no pink/grey cast)' },
 ];
@@ -40,7 +39,8 @@ export function QaScorecard({ data }: QaScorecardProps) {
   const dialogRef = useRef<HTMLDialogElement | null>(null);
   const [contactSheetReady, setContactSheetReady] = useState(false);
 
-  const contactUrl = data?.media?.contactSheetUrl ?? './media/warangal-contact-sheet.png';
+  const normalized = useMemo(() => normalizeQa(data), [data]);
+  const contactUrl = normalized.contactUrl;
 
   useEffect(() => {
     let cancelled = false;
@@ -76,7 +76,7 @@ export function QaScorecard({ data }: QaScorecardProps) {
     return () => dialog.removeEventListener('click', handleClick);
   }, []);
 
-  const status = data?.status ?? 'pending';
+  const status = normalized.status;
   const badgeClass = status === 'pass' ? 'pass' : status === 'fail' ? 'fail' : 'pending';
   const statusLabel =
     status === 'pass'
@@ -97,8 +97,8 @@ export function QaScorecard({ data }: QaScorecardProps) {
           </span>
           <h2 className="section-title">Fail-closed quality gate before every upload</h2>
           <p className="section-desc">
-            Reads <code>./data/qa-v2-summary.json</code> live. Tracks visual brightness, motion
-            cadence, pacing, broadcast loudness, flicker scan, and ground colour cast.
+            Reads <code>./data/qa-v2-summary.json</code> live. Tracks visual resolution, motion
+            cadence, broadcast loudness, flicker scan, and ground colour cast.
           </p>
         </div>
 
@@ -115,37 +115,51 @@ export function QaScorecard({ data }: QaScorecardProps) {
               {statusLabel}
             </span>
             <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-              {data?.summary ?? 'Awaiting final 3D render and measured QA scorecard.'}
+              {normalized.summaryText}
             </span>
           </div>
-          {data?.updatedAt && (
+          {normalized.updatedAt && (
             <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-              Updated {new Date(data.updatedAt).toLocaleString()}
+              Updated {new Date(normalized.updatedAt).toLocaleString()}
             </span>
           )}
         </div>
 
         <div className="qa-grid">
-          <div className="metrics-grid">
-            {METRIC_SPECS.map((spec) => {
-              const rawVal = data?.metrics?.[spec.key];
-              const hasValue = rawVal !== null && rawVal !== undefined && rawVal !== '';
-              const formatted = hasValue
-                ? spec.format
-                  ? spec.format(rawVal)
-                  : String(rawVal)
-                : 'Pending';
+          <div>
+            <div className="metrics-grid">
+              {METRIC_SPECS.map((spec) => {
+                const rawVal = normalized.metrics[spec.key];
+                const hasValue = rawVal !== null && rawVal !== undefined && rawVal !== '';
+                const formatted = hasValue
+                  ? spec.format
+                    ? spec.format(rawVal)
+                    : String(rawVal)
+                  : 'Pending';
 
-              return (
-                <div key={spec.key} className="metric-card">
-                  <div className="metric-label">
-                    <span>{spec.label}</span>
+                return (
+                  <div key={spec.key} className="metric-card">
+                    <div className="metric-label">
+                      <span>{spec.label}</span>
+                    </div>
+                    <div className={`metric-value${hasValue ? '' : ' pending'}`}>{formatted}</div>
+                    <div className="metric-target">Target: {spec.target}</div>
                   </div>
-                  <div className={`metric-value${hasValue ? '' : ' pending'}`}>{formatted}</div>
-                  <div className="metric-target">Target: {spec.target}</div>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
+
+            {normalized.suites.length > 0 && (
+              <div className="qa-suites-list" aria-label="Measured QA suite results">
+                {normalized.suites.map((suite) => (
+                  <div key={suite.suite} className="qa-suite-row">
+                    <span className="qa-suite-name">{suite.suite}</span>
+                    <span className={`qa-suite-pill ${suite.status}`}>{suite.status}</span>
+                    <span className="qa-suite-note">{suite.note ?? ''}</span>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
 
           <div className="contact-sheet-card">
