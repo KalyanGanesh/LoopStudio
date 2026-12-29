@@ -1,0 +1,34 @@
+{
+  "network": "LoopStudio",
+  "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
+  "updatedAt": "2026-12-29T14:20:00Z",
+  "timezone": "Asia/Kolkata",
+  "activeSchedule": {
+    "mode": "1-short-per-day",
+    "slotIST": "19:30",
+    "longFormIST": "Sun 11:00",
+    "days": {
+      "Mon": "Kota Katha (@kotakatha)",
+      "Tue": "AtomAdda (@atom-adda)",
+      "Wed": "Kota Katha (@kotakatha)",
+      "Thu": "AtomAdda (@atom-adda)",
+      "Fri": "Kota Katha (@kotakatha)",
+      "Sat": "AtomAdda (@atom-adda)",
+      "Sun": "Kota Katha (@kotakatha)"
+    },
+    "upcomingChannel": "Sylicon Bytes (coming soon)"
+  },
+  "published": [
+    {
+      "id": "warangal-mud-fort-v2",
+      "channel": "Kota Katha",
+      "handle": "@kotakatha",
+      "title": "Rani Rudramadevi Mud Fort Secret | Firangulni Aapina Warangal Kota! #Shorts",
+      "format": "short",
+      "durationSec": 59.45,
+      "shots": 18,
+      "publishedAt": "2026-12-29T14:05:00Z",
+      "youtubeUrl": "https://youtube.com/shorts/f3vutv8HMIA"
+    }
+  ]
+}
