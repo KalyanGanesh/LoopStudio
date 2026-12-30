@@ -1,7 +1,7 @@
 {
   "network": "LoopStudio",
   "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
-  "updatedAt": "2026-12-30T05:01:25.303Z",
+  "updatedAt": "2026-12-29T16:13:00Z",
   "timezone": "Asia/Kolkata",
   "activeSchedule": {
     "mode": "2-shorts-per-day (zero-gap)",
@@ -19,28 +19,6 @@
     "upcomingChannel": "Sylicon Bytes (16:00 IST drop-in)"
   },
   "published": [
-    {
-      "id": "kota-katha-ep3-chola-armada",
-      "channel": "Kota Katha",
-      "handle": "@kotakatha",
-      "title": "Chola Naval Engineering (1025 AD Srivijaya Surprise Armada) | Chola Navy 1000 Years Secret #Shorts",
-      "format": "short",
-      "durationSec": 51.0,
-      "shots": 22,
-      "publishedAt": "2026-12-30T07:00:15Z",
-      "youtubeUrl": "https://youtube.com/shorts/cK7m9X2pQ_s"
-    },
-    {
-      "id": "atom-adda-ep2-flight-paths",
-      "channel": "AtomAdda",
-      "handle": "@atom-adda",
-      "title": "Why Planes Don't Fly Straight Lines (Great Circle + Jet Stream) | Great Circle Flight Secret #Shorts",
-      "format": "short",
-      "durationSec": 48.0,
-      "shots": 20,
-      "publishedAt": "2026-12-30T14:00:22Z",
-      "youtubeUrl": "https://youtube.com/shorts/aA4dE8vL1_w"
-    },
     {
       "id": "kota-katha-ep2-golconda-clap",
       "channel": "Kota Katha",
