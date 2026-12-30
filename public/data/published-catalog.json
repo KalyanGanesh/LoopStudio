@@ -1,7 +1,7 @@
 {
   "network": "LoopStudio",
   "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
-  "updatedAt": "2026-12-30T11:47:00Z",
+  "updatedAt": "2026-12-30T12:20:49Z",
   "timezone": "Asia/Kolkata",
   "activeSchedule": {
     "mode": "2-shorts-per-day (zero-gap)",
@@ -19,6 +19,17 @@
     "upcomingChannel": "Sylicon Bytes (16:00 IST drop-in)"
   },
   "published": [
+    {
+      "id": "kota-katha-ep3-chola-naval",
+      "channel": "Kota Katha",
+      "handle": "@kotakatha",
+      "title": "Chola Navy Secret 1025 AD | 2,500 km Surprise Ocean Attack Ela? #Shorts",
+      "format": "short",
+      "durationSec": 111.23,
+      "shots": 18,
+      "publishedAt": "2026-12-30T12:20:18Z",
+      "youtubeUrl": "https://youtube.com/shorts/0dyZiuquQLk"
+    },
     {
       "id": "atom-adda-ep2-blackhole",
       "channel": "AtomAdda",
