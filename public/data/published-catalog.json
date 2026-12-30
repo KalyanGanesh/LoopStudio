@@ -1,7 +1,7 @@
 {
   "network": "LoopStudio",
   "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
-  "updatedAt": "2026-12-29T16:13:00Z",
+  "updatedAt": "2026-12-30T10:13:25Z",
   "timezone": "Asia/Kolkata",
   "activeSchedule": {
     "mode": "2-shorts-per-day (zero-gap)",
@@ -19,6 +19,17 @@
     "upcomingChannel": "Sylicon Bytes (16:00 IST drop-in)"
   },
   "published": [
+    {
+      "id": "atom-adda-ep2-great-circle",
+      "channel": "AtomAdda",
+      "handle": "@atom-adda",
+      "title": "Flights Straight Line Lo Enduku Vellavu? | Great Circle Secret! #Shorts",
+      "format": "short",
+      "durationSec": 77.67,
+      "shots": 17,
+      "publishedAt": "2026-12-30T10:13:06Z",
+      "youtubeUrl": "https://youtube.com/shorts/WWoVy57hzwY"
+    },
     {
       "id": "kota-katha-ep2-golconda-clap",
       "channel": "Kota Katha",
