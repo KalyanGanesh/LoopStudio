@@ -1,7 +1,7 @@
 {
   "network": "LoopStudio",
   "siteUrl": "https://kalyanganesh.github.io/LoopStudio/",
-  "updatedAt": "2026-12-30T10:31:30Z",
+  "updatedAt": "2026-12-30T11:47:00Z",
   "timezone": "Asia/Kolkata",
   "activeSchedule": {
     "mode": "2-shorts-per-day (zero-gap)",
@@ -19,6 +19,17 @@
     "upcomingChannel": "Sylicon Bytes (16:00 IST drop-in)"
   },
   "published": [
+    {
+      "id": "atom-adda-ep2-blackhole",
+      "channel": "AtomAdda",
+      "handle": "@atom-adda",
+      "title": "Black Hole Lo Padithe Em Avuthundi? | Time Freeze & Twist! #Shorts",
+      "format": "short",
+      "durationSec": 89.17,
+      "shots": 12,
+      "publishedAt": "2026-12-30T11:46:31Z",
+      "youtubeUrl": "https://youtube.com/shorts/TzyuRGh8dQs"
+    },
     {
       "id": "kota-katha-ep2-golconda-clap",
       "channel": "Kota Katha",
